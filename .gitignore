@@ -1,15 +1,21 @@
-# Python cache and bytecode
+# Python
 __pycache__/
 *.pyc
 *.pyo
 
-# Virtual environments
-.venv/
-env/
+# Virtual Environment
+venv/
+Lib/
+Scripts/
+pyvenv.cfg
+
+# Pytest cache
+.pytest_cache/
+CACHEDIR.TAG
 
 # Data files
 data.json
 
-# OS files
-.DS_Store
-Thumbs.db
+# IDE settings
+.vscode/
+.idea/
