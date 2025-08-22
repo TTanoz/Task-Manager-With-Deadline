@@ -1,0 +1,15 @@
+# Python cache and bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+env/
+
+# Data files
+data.json
+
+# OS files
+.DS_Store
+Thumbs.db

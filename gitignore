@@ -1,0 +1,33 @@
+# Python cache and bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# IDE & tooling
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Coverage & reports
+htmlcov/
+.coverage
+.coverage.*
+.cache/
+.pytest_cache/
+
+# Data files
+data.json
